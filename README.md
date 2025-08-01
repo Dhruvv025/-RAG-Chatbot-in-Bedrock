@@ -22,7 +22,7 @@ The final application is a chatbot that becomes an expert on any set of document
 
 ---
 
-## 🖼️ Project Architecture:
+## 🏗️ Project Architecture:
 
 Here you can add diagrams illustrating the project's functionality and architecture.
 
@@ -39,7 +39,6 @@ Here you can add diagrams illustrating the project's functionality and architect
 
 ---
 
-## 🏗️ Architecture
 
 The project follows a standard RAG pipeline on AWS. The workflow for a user query is as follows:
 
